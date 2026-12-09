@@ -1,0 +1,13 @@
+@media (min-width: 992px) {
+    .sidebar {
+        top: 4.5rem;
+    }
+}
+
+.sidebar .nav-link.active {
+    border-radius: 0.5rem;
+}
+
+#panelMahasiswa {
+    scroll-margin-top: 4.5rem;
+}
